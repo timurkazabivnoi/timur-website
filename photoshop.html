@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фотошоп | Тимур</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">Тимур | Фотошоп</a>
+            <nav class="nav">
+                <a href="index.html" class="nav-link"><i class="fas fa-home"></i> Главная</a>
+                <a href="montage.html" class="nav-link"><i class="fas fa-video"></i> Монтаж</a>
+                <a href="photoshop.html" class="nav-link active"><i class="fas fa-palette"></i> Фотошоп</a>
+                <a href="roblox.html" class="nav-link"><i class="fas fa-gamepad"></i> Роблокс</a>
+                <a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> Контакты</a>
+            </nav>
+            <button id="themeToggle" class="theme-btn"><i class="fas fa-moon"></i></button>
+        </div>
+    </header>
+
+    <section class="page-hero photoshop-hero">
+        <div class="container">
+            <h1 class="hero-title">Графика в Photoshop</h1>
+            <p class="hero-subtitle">Создание баннеров, обработка фото, дизайн для соцсетей и YouTube</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Мои работы</h2>
+            
+            <!-- Галерея работ -->
+            <div class="gallery-section">
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">Все работы</button>
+                    <button class="filter-btn" data-filter="banner">Баннеры</button>
+                    <button class="filter-btn" data-filter="photo">Обработка фото</button>
+                    <button class="filter-btn" data-filter="youtube">Для YouTube</button>
+                    <button class="filter-btn" data-filter="social">Соцсети</button>
+                </div>
+                
+                <div class="gallery-grid">
+                    <!-- Работа 1 -->
+                    <div class="gallery-item" data-category="banner youtube">
+                        <div class="gallery-img-container">
+                            <img src="https://images.unsplash.com/photo-1635805737707-575885ab0820?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 alt="YouTube баннер" class="gallery-img">
+                            <div class="gallery-overlay">
+                                <button class="view-btn" data-img="1">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h4>YouTube баннер для геймера</h4>
+                            <p>Динамичный баннер с игровыми персонажами и эффектами</p>
+                            <div class="gallery-tags">
+                                <span class="tag">Photoshop</span>
+                                <span class="tag">Баннер</span>
+                                <span class="tag">YouTube</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Работа 2 -->
+                    <div class="gallery-item" data-category="photo">
+                        <div class="gallery-img-container">
+                            <img src="https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 alt="Обработка фото" class="gallery-img">
+                            <div class="gallery-overlay">
+                                <button class="view-btn" data-img="2">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h4>Обработка портрета</h4>
+                            <p>Ретушь кожи, цветокоррекция, художественные эффекты</p>
+                            <div class="gallery-tags">
+                                <span class="tag">Photoshop</span>
+                                <span class="tag">Ретушь</span>
+                                <span class="tag">Портрет</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Работа 3 -->
+                    <div class="gallery-item" data-category="social banner">
+                        <div class="gallery-img-container">
+                            <img src="https://images.unsplash.com/photo-1611605698323-b1e99cfd37ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 alt="Пост для соцсетей" class="gallery-img">
+                            <div class="gallery-overlay">
+                                <button class="view-btn" data-img="3">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h4>Пост для Instagram</h4>
+                            <p>Рекламный пост с продуктом и текстовыми элементами</p>
+                            <div class="gallery-tags">
+                                <span class="tag">Photoshop</span>
+                                <span class="tag">Соцсети</span>
+                                <span class="tag">Реклама</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Работа 4 -->
+                    <div class="gallery-item" data-category="youtube">
+                        <div class="gallery-img-container">
+                            <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 alt="Обложка для видео" class="gallery-img">
+                            <div class="gallery-overlay">
+                                <button class="view-btn" data-img="4">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h4>Обложка для видео</h4>
+                            <p>Яркая обложка с текстом и игровыми скриншотами</p>
+                            <div class="gallery-tags">
+                                <span class="tag">Photoshop</span>
+                                <span class="tag">YouTube</span>
+                                <span class="tag">Обложка</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Работа 5 -->
+                    <div class="gallery-item" data-category="photo">
+                        <div class="gallery-img-container">
+                            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 alt="Фотоколлаж" class="gallery-img">
+                            <div class="gallery-overlay">
+                                <button class="view-btn" data-img="5">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h4>Фотоколлаж</h4>
+                            <p>Креативный коллаж из нескольких фотографий</p>
+                            <div class="gallery-tags">
+                                <span class="tag">Photoshop</span>
+                                <span class="tag">Коллаж</span>
+                                <span class="tag">Креатив</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Работа 6 -->
+                    <div class="gallery-item" data-category="social">
+                        <div class="gallery-img-container">
+                            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 alt="Сторис для Instagram" class="gallery-img">
+                            <div class="gallery-overlay">
+                                <button class="view-btn" data-img="6">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <h4>Сторис для Instagram</h4>
+                            <p>Анимированный сторис с текстом и стикерами</p>
+                            <div class="gallery-tags">
+                                <span class="tag">Photoshop</span>
+                                <span class="tag">Сторис</span>
+                                <span class="tag">Instagram</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Модальное окно для просмотра изображений -->
+            <div id="imageModal" class="modal">
+                <div class="modal-content">
+                    <span class="close-modal">&times;</span>
+                    <img id="modalImage" src="" alt="Увеличенное изображение">
+                    <div class="modal-info">
+                        <h3 id="modalTitle"></h3>
+                        <p id="modalDescription"></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Мои навыки в Photoshop -->
+            <div class="photoshop-skills">
+                <h3>Что я умею в Photoshop:</h3>
+                
+                <div class="skills-progress">
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span>Ретушь и обработка фото</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span>Создание баннеров и обложек</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span>Работа со слоями и масками</span>
+                            <span>92%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 92%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span>Коллажи и композиция</span>
+                            <span>88%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 88%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span>Работа с текстом и типографика</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-item">
+                        <div class="progress-header">
+                            <span>Цветокоррекция и фильтры</span>
+                            <span>93%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 93%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Инструменты и программы -->
+            <div class="tools-section">
+                <h3>Инструменты, которые я использую:</h3>
+                
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <i class="fab fa-adobe"></i>
+                        <h4>Adobe Photoshop</h4>
+                        <p>Основная программа для работы с графикой</p>
+                    </div>
+                    
+                    <div class="tool-card">
+                        <i class="fas fa-palette"></i>
+                        <h4>ColorZilla</h4>
+                        <p>Пипетка и подбор цветов для веб-дизайна</p>
+                    </div>
+                    
+                    <div class="tool-card">
+                        <i class="fas fa-font"></i>
+                        <h4>Google Fonts</h4>
+                        <p>Большая библиотека шрифтов для проектов</p>
+                    </div>
+                    
+                    <div class="tool-card">
+                        <i class="fas fa-images"></i>
+                        <h4>Unsplash</h4>
+                        <p>Источник бесплатных стоковых фотографий</p>
+                    </div>
+                    
+                    <div class="tool-card">
+                        <i class="fas fa-vector-square"></i>
+                        <h4>Adobe Illustrator</h4>
+                        <p>Для векторной графики и логотипов</p>
+                    </div>
+                    
+                    <div class="tool-card">
+                        <i class="fas fa-magic"></i>
+                        <h4>AI-инструменты</h4>
+                        <p>Использую нейросети для идей и inspiration</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Заказать дизайн -->
+            <div class="order-section">
+                <div class="order-card">
+                    <h3>Нужен дизайн для проекта?</h3>
+                    <p>Я могу сделать для тебя:</p>
+                    
+                    <ul class="order-list">
+                        <li>🎨 Баннер для YouTube канала</li>
+                        <li>📱 Аватарки и обложки для соцсетей</li>
+                        <li>📸 Обработку фотографий</li>
+                        <li>🎮 Дизайн для игровых проектов</li>
+                        <li>💡 Логотипы и фирменный стиль</li>
+                        <li>📄 Презентации и инфографику</li>
+                    </ul>
+                    
+                    <div class="order-pricing">
+                        <div class="price-card">
+                            <h4>Базовый</h4>
+                            <p class="price">Бесплатно*</p>
+                            <p>Простые правки и мелкие задачи для друзей</p>
+                        </div>
+                        
+                        <div class="price-card">
+                            <h4>Стандартный</h4>
+                            <p class="price">от 500₽</p>
+                            <p>Баннеры, обработка фото, дизайн постов</p>
+                        </div>
+                        
+                        <div class="price-card">
+                            <h4>Проект</h4>
+                            <p class="price">от 1500₽</p>
+                            <p>Полный дизайн для канала/соцсетей</p>
+                        </div>
+                    </div>
+                    
+                    <a href="contact.html" class="btn btn-order">
+                        <i class="fas fa-pencil-alt"></i> Заказать дизайн
+                    </a>
+                    
+                    <p class="order-note">* Бесплатно делаю для друзей и интересных проектов</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="back-to-home">
+        <div class="container">
+            <a href="index.html" class="btn"><i class="fas fa-arrow-left"></i> Вернуться на главную</a>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© <span id="currentYear">2024</span> Тимур. Графический дизайн в Photoshop.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Устанавливаем текущий год
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Переключение темы
+        const themeToggleBtn = document.getElementById('themeToggle');
+        if (themeToggleBtn) {
+            const icon = themeToggleBtn.querySelector('i');
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            
+            if (savedTheme === 'dark') {
+                document.body.classList.add('dark-theme');
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+            }
+
+            themeToggleBtn.addEventListener('click', () => {
+                document.body.classList.toggle('dark-theme');
+                
+                if (document.body.classList.contains('dark-theme')) {
+                    icon.classList.remove('fa-moon');
+                    icon.classList.add('fa-sun');
+                    localStorage.setItem('theme', 'dark');
+                } else {
+                    icon.classList.remove('fa-sun');
+                    icon.classList.add('fa-moon');
+                    localStorage.setItem('theme', 'light');
+                }
+            });
+        }
+
+        // Фильтрация галереи
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Убираем активный класс у всех кнопок
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                // Добавляем активный класс нажатой кнопке
+                button.classList.add('active');
+                
+                const filterValue = button.getAttribute('data-filter');
+                
+                galleryItems.forEach(item => {
+                    if (filterValue === 'all' || item.getAttribute('data-category').includes(filterValue)) {
+                        item.style.display = 'block';
+                        setTimeout(() => {
+                            item.style.opacity = '1';
+                            item.style.transform = 'scale(1)';
+                        }, 100);
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = 'scale(0.8)';
+                        setTimeout(() => {
+                            item.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+
+        // Модальное окно для просмотра изображений
+        const modal = document.getElementById('imageModal');
+        const modalImage = document.getElementById('modalImage');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalDescription = document.getElementById('modalDescription');
+        const closeModal = document.querySelector('.close-modal');
+        const viewButtons = document.querySelectorAll('.view-btn');
+        
+        // Данные для модального окна (можно расширить)
+        const imageData = {
+            1: {
+                title: "YouTube баннер для геймера",
+                description: "Динамичный баннер с игровыми персонажами, эффектами свечения и читаемым текстом. Создан в Photoshop с использованием слоев, масок и фильтров.",
+                src: "https://images.unsplash.com/photo-1635805737707-575885ab0820?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+            },
+            2: {
+                title: "Обработка портрета",
+                description: "Профессиональная ретушь кожи, цветокоррекция, работа с тенями и светами. Добавлены художественные эффекты для создания настроения.",
+                src: "https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+            },
+            3: {
+                title: "Пост для Instagram",
+                description: "Рекламный пост для соцсетей с продуктом, текстовыми элементами и призывом к действию. Внимание к деталям и читаемости.",
+                src: "https://images.unsplash.com/photo-1611605698323-b1e99cfd37ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+            },
+            4: {
+                title: "Обложка для видео",
+                description: "Яркая и привлекающая внимание обложка для YouTube видео с текстом и игровыми скриншотами. Оптимизирована для мобильных устройств.",
+                src: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+            },
+            5: {
+                title: "Фотоколлаж",
+                description: "Креативный коллаж из нескольких фотографий с единой цветовой гаммой и композицией. Использованы слои и режимы наложения.",
+                src: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+            },
+            6: {
+                title: "Сторис для Instagram",
+                description: "Анимированный сторис с текстом, стикерами и геометками. Создан с учетом формата и длительности просмотра.",
+                src: "https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+            }
+        };
+
+        // Открытие модального окна
+        viewButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const imgId = button.getAttribute('data-img');
+                const data = imageData[imgId];
+                
+                if (data) {
+                    modalImage.src = data.src;
+                    modalImage.alt = data.title;
+                    modalTitle.textContent = data.title;
+                    modalDescription.textContent = data.description;
+                    modal.style.display = 'block';
+                    document.body.style.overflow = 'hidden'; // Блокируем прокрутку страницы
+                }
+            });
+        });
+
+        // Закрытие модального окна
+        closeModal.addEventListener('click', () => {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto'; // Возвращаем прокрутку
+        });
+
+        // Закрытие по клику вне изображения
+        window.addEventListener('click', (event) => {
+            if (event.target === modal) {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Анимация элементов при прокрутке
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.gallery-item, .progress-item, .tool-card');
+            
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                
+                if (elementTop < windowHeight - 100) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        }
+
+        // Изначально скрываем элементы
+        const animatedElements = document.querySelectorAll('.gallery-item, .progress-item, .tool-card');
+        animatedElements.forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+        });
+
+        // Запускаем анимацию
+        window.addEventListener('scroll', animateOnScroll);
+        window.addEventListener('load', animateOnScroll);
+    </script>
+</body>
+</html>

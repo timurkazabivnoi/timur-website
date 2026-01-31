@@ -1,0 +1,1369 @@
+/* Основные стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-theme {
+    background-color: #1a1a2e;
+    color: #e6e6e6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Шапка */
+.header {
+    background-color: #fff;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+body.dark-theme .header {
+    background-color: #16213e;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.3);
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #6a11cb;
+    text-decoration: none;
+}
+
+.nav {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+body.dark-theme .nav-link {
+    color: #ccc;
+}
+
+.nav-link:hover, .nav-link.active {
+    background-color: #6a11cb;
+    color: white;
+}
+
+.theme-btn {
+    background: linear-gradient(45deg, #6a11cb, #2575fc);
+    color: white;
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s;
+}
+
+.theme-btn:hover {
+    transform: rotate(15deg);
+}
+
+/* Главная герой-секция */
+.hero {
+    padding: 100px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    margin-bottom: 40px;
+    border-radius: 0 0 30px 30px;
+}
+
+.hero-title {
+    font-size: 3.2rem;
+    margin-bottom: 20px;
+}
+
+.highlight {
+    color: #ffd166;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.hero-subtitle {
+    font-size: 1.4rem;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    opacity: 0.95;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(45deg, #ffd166, #ffc145);
+    color: #333;
+    padding: 15px 35px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-align: center;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn-hero-outline {
+    background: transparent;
+    border: 2px solid #ffd166;
+    color: #ffd166;
+}
+
+.btn-hero-outline:hover {
+    background: #ffd166;
+    color: #333;
+}
+
+.btn-block {
+    width: 100%;
+    padding: 18px;
+}
+
+/* Секции */
+.section {
+    padding: 80px 20px;
+}
+
+.section-dark {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+body.dark-theme .section-dark {
+    background: linear-gradient(135deg, #0f3460 0%, #1a1a2e 100%);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.8rem;
+    margin-bottom: 60px;
+    color: #6a11cb;
+}
+
+body.dark-theme .section-title {
+    color: #8a2be2;
+}
+
+/* Карточки навыков */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.skill-card {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+body.dark-theme .skill-card {
+    background-color: #16213e;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.skill-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+.skill-icon {
+    font-size: 4.5rem;
+    margin-bottom: 25px;
+    display: block;
+}
+
+.skill-icon.montage { color: #ff4757; }
+.skill-icon.photoshop { color: #3742fa; }
+.skill-icon.roblox { color: #00b894; }
+
+.skill-card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+body.dark-theme .skill-card h3 {
+    color: #fff;
+}
+
+.skill-card p {
+    color: #666;
+    font-size: 1.1rem;
+}
+
+body.dark-theme .skill-card p {
+    color: #ccc;
+}
+
+/* Сетка работ */
+.works-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.work-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    transition: all 0.3s;
+    border: 2px solid transparent;
+}
+
+body.dark-theme .work-card {
+    background-color: #16213e;
+    border-color: #0f3460;
+}
+
+.work-card:hover {
+    border-color: #6a11cb;
+    transform: scale(1.05);
+}
+
+.work-icon {
+    font-size: 3rem;
+    color: #6a11cb;
+    margin-bottom: 20px;
+}
+
+.work-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #6a11cb;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* Страница монтажа */
+.page-hero {
+    padding: 80px 20px;
+    text-align: center;
+    color: white;
+    margin-bottom: 40px;
+    border-radius: 0 0 30px 30px;
+}
+
+.montage-hero {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%);
+}
+
+.contact-hero {
+    background: linear-gradient(135deg, #4ecdc4 0%, #44a08d 100%);
+}
+
+.video-container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 50px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+body.dark-theme .video-container {
+    background-color: #16213e;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 */
+    height: 0;
+    margin: 20px 0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.video-info {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.video-info span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #666;
+}
+
+body.dark-theme .video-info span {
+    color: #ccc;
+}
+
+.skills-list ul {
+    list-style: none;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 15px;
+}
+
+body.dark-theme .skills-list ul {
+    background: #16213e;
+}
+
+.skills-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+body.dark-theme .skills-list li {
+    border-bottom-color: #0f3460;
+}
+
+.skills-list li:last-child {
+    border-bottom: none;
+}
+
+.skills-list .fa-check {
+    color: #00b894;
+}
+
+/* Страница контактов */
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    margin-top: 30px;
+}
+
+@media (max-width: 900px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.contact-info, .contact-form-container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+body.dark-theme .contact-info,
+body.dark-theme .contact-form-container {
+    background-color: #16213e;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #eee;
+}
+
+body.dark-theme .contact-item {
+    border-bottom-color: #0f3460;
+}
+
+.contact-item i {
+    font-size: 1.5rem;
+    color: #6a11cb;
+    width: 40px;
+}
+
+.social-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.social-btn.youtube { background-color: #ff0000; }
+.social-btn.vk { background-color: #4c75a3; }
+.social-btn.telegram { background-color: #0088cc; }
+
+.social-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-3px);
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: #333;
+}
+
+body.dark-theme .form-group label {
+    color: #fff;
+}
+
+.form-input {
+    width: 100%;
+    padding: 18px;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    transition: border-color 0.3s;
+    background: #f8f9fa;
+}
+
+body.dark-theme .form-input {
+    background-color: #0f3460;
+    border-color: #16213e;
+    color: #fff;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #6a11cb;
+    background: white;
+}
+
+body.dark-theme .form-input:focus {
+    background-color: #1a1a2e;
+}
+
+.form-note {
+    margin-top: 30px;
+    padding: 20px;
+    background: #f0f8ff;
+    border-radius: 10px;
+}
+
+body.dark-theme .form-note {
+    background: #0f3460;
+}
+
+.form-note ol {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+/* Кнопка "Назад" */
+.back-to-home {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Сообщения формы */
+.message {
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.1rem;
+    margin-top: 20px;
+    display: none;
+}
+
+.message.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.message.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Подвал */
+.footer {
+    background: linear-gradient(135deg, #232526 0%, #414345 100%);
+    color: #aaa;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+
+body.dark-theme .footer {
+    background: linear-gradient(135deg, #0d1117 0%, #161b22 100%);
+}
+
+.footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+}
+
+.social-link {
+    color: #aaa;
+    font-size: 1.5rem;
+    transition: color 0.3s;
+}
+
+.social-link:hover {
+    color: #6a11cb;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    
+    .hero-title {
+        font-size: 2.2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .footer .container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+/* Стили для Telegram формы */
+.telegram-note {
+    background: linear-gradient(135deg, #0088cc15, #00aced15);
+    border-left: 4px solid #0088cc;
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 30px;
+}
+
+body.dark-theme .telegram-note {
+    background: linear-gradient(135deg, #0088cc25, #00aced25);
+}
+
+.telegram-note .fa-telegram {
+    color: #0088cc;
+    font-size: 1.2rem;
+    margin-right: 10px;
+}
+
+.telegram-note ol {
+    margin-left: 25px;
+    margin-top: 15px;
+}
+
+.telegram-note li {
+    margin-bottom: 10px;
+    padding-left: 5px;
+}
+
+#telegramStatus {
+    margin-top: 20px;
+    padding: 12px 15px;
+    border-radius: 10px;
+    background: #f8f9fa;
+    font-weight: normal;
+    border: 1px solid #dee2e6;
+}
+
+body.dark-theme #telegramStatus {
+    background: #1a1a2e;
+    border-color: #0f3460;
+}
+
+.btn-block .fa-telegram {
+    margin-right: 10px;
+}
+
+.fa-spinner {
+    animation: spin 1s linear infinite;
+    margin-right: 10px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Анимация успешной отправки */
+.btn-success {
+    background: #00b894 !important;
+}
+/* ===== СТИЛИ ДЛЯ СТРАНИЦЫ "РОБЛОКС" ===== */
+.roblox-hero {
+    background: linear-gradient(135deg, #00b894 0%, #00a085 100%);
+}
+
+/* Карточки проектов */
+.project-card {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+body.dark-theme .project-card {
+    background-color: #16213e;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+body.dark-theme .project-header {
+    border-bottom-color: #0f3460;
+}
+
+.project-header h3 {
+    font-size: 1.8rem;
+    color: #6a11cb;
+    margin: 0;
+}
+
+body.dark-theme .project-header h3 {
+    color: #8a2be2;
+}
+
+.project-status {
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.project-status[data-status="completed"] {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.project-status[data-status="in-progress"] {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.project-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+@media (max-width: 768px) {
+    .project-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+.project-image {
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.project-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.5s ease;
+}
+
+.project-img:hover {
+    transform: scale(1.05);
+}
+
+.project-features ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.project-features li {
+    padding: 8px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.project-features li i {
+    color: #6a11cb;
+}
+
+.project-stats {
+    display: flex;
+    gap: 30px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.stat {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    background: #f8f9fa;
+    border-radius: 12px;
+}
+
+body.dark-theme .stat {
+    background: #0f3460;
+}
+
+.stat i {
+    color: #6a11cb;
+    font-size: 1.2rem;
+}
+
+/* Секция навыков Roblox */
+.skills-section {
+    margin-top: 60px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.skill-item {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+body.dark-theme .skill-item {
+    background-color: #16213e;
+}
+
+.skill-item:hover {
+    border-color: #6a11cb;
+    transform: translateY(-5px);
+}
+
+.skill-item i {
+    font-size: 3rem;
+    color: #6a11cb;
+    margin-bottom: 15px;
+}
+
+.skill-item h4 {
+    margin: 15px 0 10px;
+    color: #333;
+}
+
+body.dark-theme .skill-item h4 {
+    color: #fff;
+}
+
+/* Видео секция */
+.video-section {
+    margin-top: 60px;
+    padding: 30px;
+    background: #f8f9fa;
+    border-radius: 20px;
+}
+
+body.dark-theme .video-section {
+    background: #0f3460;
+}
+
+.video-description {
+    text-align: center;
+    margin-top: 15px;
+    color: #666;
+}
+
+body.dark-theme .video-description {
+    color: #ccc;
+}
+
+/* Призыв к действию */
+.cta-section {
+    margin-top: 60px;
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    border-radius: 20px;
+    color: white;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: #6a11cb;
+}
+
+.roblox-info {
+    margin-top: 30px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 15px;
+    display: inline-block;
+}
+
+/* ===== СТИЛИ ДЛЯ СТРАНИЦЫ "ФОТОШОП" ===== */
+.photoshop-hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Галерея */
+.gallery-filters {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.filter-btn {
+    padding: 12px 25px;
+    background: #f0f0f0;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    color: #555;
+}
+
+body.dark-theme .filter-btn {
+    background: #16213e;
+    color: #ccc;
+}
+
+.filter-btn:hover {
+    background: #6a11cb;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.filter-btn.active {
+    background: #6a11cb;
+    color: white;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.gallery-item {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    opacity: 1;
+    transform: scale(1);
+}
+
+body.dark-theme .gallery-item {
+    background-color: #16213e;
+}
+
+.gallery-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.gallery-img-container {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+
+.gallery-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.gallery-img:hover {
+    transform: scale(1.1);
+}
+
+.gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.gallery-img-container:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.view-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: white;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+.view-btn:hover {
+    background: #6a11cb;
+    color: white;
+    transform: scale(1.1);
+}
+
+.gallery-info {
+    padding: 20px;
+}
+
+.gallery-info h4 {
+    margin: 0 0 10px;
+    color: #333;
+}
+
+body.dark-theme .gallery-info h4 {
+    color: #fff;
+}
+
+.gallery-info p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+body.dark-theme .gallery-info p {
+    color: #ccc;
+}
+
+.gallery-tags {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.tag {
+    padding: 5px 12px;
+    background: #f0f0f0;
+    border-radius: 15px;
+    font-size: 0.85rem;
+    color: #555;
+}
+
+body.dark-theme .tag {
+    background: #0f3460;
+    color: #ccc;
+}
+
+/* Модальное окно */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    overflow: auto;
+}
+
+.modal-content {
+    margin: 5% auto;
+    width: 90%;
+    max-width: 1000px;
+    position: relative;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+body.dark-theme .modal-content {
+    background: #16213e;
+}
+
+.close-modal {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 1001;
+    background: rgba(0, 0, 0, 0.5);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.close-modal:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+#modalImage {
+    width: 100%;
+    height: 500px;
+    object-fit: contain;
+    background: #f8f9fa;
+}
+
+body.dark-theme #modalImage {
+    background: #0f3460;
+}
+
+.modal-info {
+    padding: 30px;
+}
+
+.modal-info h3 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+body.dark-theme .modal-info h3 {
+    color: #fff;
+}
+
+.modal-info p {
+    color: #666;
+    line-height: 1.6;
+}
+
+body.dark-theme .modal-info p {
+    color: #ccc;
+}
+
+/* Прогресс навыков */
+.photoshop-skills {
+    margin: 60px 0;
+}
+
+.progress-item {
+    margin-bottom: 25px;
+}
+
+.progress-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.progress-bar {
+    height: 12px;
+    background: #f0f0f0;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+body.dark-theme .progress-bar {
+    background: #0f3460;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+    border-radius: 6px;
+    transition: width 1.5s ease;
+}
+
+/* Инструменты */
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.tool-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+body.dark-theme .tool-card {
+    background-color: #16213e;
+}
+
+.tool-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.tool-card i {
+    font-size: 3rem;
+    color: #6a11cb;
+    margin-bottom: 15px;
+}
+
+.tool-card h4 {
+    margin: 15px 0 10px;
+    color: #333;
+}
+
+body.dark-theme .tool-card h4 {
+    color: #fff;
+}
+
+/* Заказ дизайна */
+.order-section {
+    margin-top: 60px;
+}
+
+.order-card {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+}
+
+body.dark-theme .order-card {
+    background: linear-gradient(135deg, #0f3460 0%, #1a1a2e 100%);
+}
+
+.order-list {
+    list-style: none;
+    padding: 0;
+    margin: 30px 0;
+    text-align: left;
+    display: inline-block;
+}
+
+.order-list li {
+    padding: 12px 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 1.1rem;
+}
+
+.order-pricing {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.price-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+body.dark-theme .price-card {
+    background-color: #16213e;
+}
+
+.price-card:hover {
+    border-color: #6a11cb;
+    transform: translateY(-10px);
+}
+
+.price-card h4 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+body.dark-theme .price-card h4 {
+    color: #fff;
+}
+
+.price {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #6a11cb;
+    margin: 20px 0;
+}
+
+.btn-order {
+    background: linear-gradient(45deg, #ff6b6b, #ee5a52);
+    color: white;
+    padding: 20px 50px;
+    font-size: 1.2rem;
+    margin-top: 20px;
+}
+
+.btn-order:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(255, 107, 107, 0.3);
+}
+
+.order-note {
+    margin-top: 20px;
+    font-style: italic;
+    color: #666;
+}
+
+body.dark-theme .order-note {
+    color: #ccc;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .order-pricing {
+        grid-template-columns: 1fr;
+    }
+    
+    .gallery-filters {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .filter-btn {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .cta-buttons .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+}

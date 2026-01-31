@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Монтаж видео | Тимур</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">Тимур | Монтаж</a>
+            <nav class="nav">
+                <a href="index.html" class="nav-link"><i class="fas fa-home"></i> Главная</a>
+                <a href="montage.html" class="nav-link active"><i class="fas fa-video"></i> Монтаж</a>
+                <a href="photoshop.html" class="nav-link"><i class="fas fa-palette"></i> Фотошоп</a>
+                <a href="roblox.html" class="nav-link"><i class="fas fa-gamepad"></i> Роблокс</a>
+                <a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> Контакты</a>
+            </nav>
+            <button id="themeToggle" class="theme-btn"><i class="fas fa-moon"></i></button>
+        </div>
+    </header>
+
+    <section class="page-hero montage-hero">
+        <div class="container">
+            <h1 class="hero-title">Монтаж видео</h1>
+            <p class="hero-subtitle">Здесь вы можете посмотреть мои работы по монтажу видео</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Мои работы</h2>
+            
+            <!-- Видео 1 -->
+            <div class="video-container" id="video1">
+                <h3>Тизер невыпущенной игры</h3>
+                <div class="video-wrapper">
+                    <!-- ВСТАВЬ СВОЮ ССЫЛКУ НА ВИДЕО -->
+                    <iframe 
+                        width="100%" 
+                        height="500" 
+                        src="https://www.youtube.com/watch?v=i1OEDpQlMJI" 
+                        title="YouTube video player" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <p class="video-description">
+                    <strong>Описание:</strong> Этот видеоролик я подготавливал к себе на курсы, чтобы показать 
+                    чему я научился за тот премижуток времени.
+                </p>
+                <div class="video-info">
+                    <span><i class="fas fa-clock"></i> Длительность: 3:45</span>
+                    <span><i class="fas fa-calendar"></i> Дата: Январь 2024</span>
+                    <span><i class="fas fa-tools"></i> Программа: Vegas Pro 18</span>
+                </div>
+            </div>
+
+            <!-- Видео 2 -->
+            <div class="video-container" id="video2">
+                <h3>35 минутная подборка моих старых видосов</h3>
+                <div class="video-wrapper">
+                    <!-- ВСТАВЬ СВОЮ ССЫЛКУ НА ВИДЕО -->
+                    <iframe 
+                        width="100%" 
+                        height="500" 
+                        src="https://www.youtube.com/watch?v=eY9vpy5UE2I" 
+                        title="YouTube video player" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <p class="video-description">
+                    <strong>Описание:</strong> В это видео ролике я взял свои старые ролики,
+                    и сделал в шуточном формате.
+                </p>
+                <div class="video-info">
+                    <span><i class="fas fa-clock"></i> Длительность: 5:20</span>
+                    <span><i class="fas fa-calendar"></i> Дата: Февраль 2024</span>
+                    <span><i class="fas fa-tools"></i> Программа: Adobe Premiere Pro</span>
+                </div>
+            </div>
+
+            <!-- Как я работаю -->
+            <div class="skills-list">
+                <h3>Что я умею в монтаже:</h3>
+                <ul>
+                    <li><i class="fas fa-check"></i> Нарезка и склейка видео</li>
+                    <li><i class="fas fa-check"></i> Цветокоррекция и фильтры</li>
+                    <li><i class="fas fa-check"></i> Добавление эффектов переходов</li>
+                    <li><i class="fas fa-check"></i> Работа со звуком (музыка, звуковые эффекты)</li>
+                    <li><i class="fas fa-check"></i> Создание субтитров и титров</li>
+                    <li><i class="fas fa-check"></i> Анимация текста и графики</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="back-to-home">
+        <div class="container">
+            <a href="index.html" class="btn"><i class="fas fa-arrow-left"></i> Вернуться на главную</a>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© <span id="currentYear">2024</span> Тимур. Работы по монтажу.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
